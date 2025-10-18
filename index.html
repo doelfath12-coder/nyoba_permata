@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akupunktur Permata | Klinik Akupunktur Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-green': '#99cc33', // Warna Utama
+                        'secondary-gray': '#666666', // Warna Teks/Sekunder
+                        'light-gray': '#f7f7f7', // Warna Latar Belakang
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans text-secondary-gray bg-white">
+
+    <nav id="navbar" class="bg-white shadow-md fixed w-full z-20 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-30">
+                <a href="#" class="text-2xl font-bold text-primary-green">
+                    <img src="assets/img/logo.png" alt="Logo Akupunktur Permata" class="h-8 inline-block mr-2">
+                    Akupunktur Permata
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#hero" class="text-secondary-gray hover:text-primary-green transition duration-300">Beranda</a>
+                    <a href="#tentang" class="text-secondary-gray hover:text-primary-green transition duration-300">Tentang Kami</a>
+                    <a href="#layanan" class="text-secondary-gray hover:text-primary-green transition duration-300">Layanan</a>
+                    <a href="#testimoni" class="text-secondary-gray hover:text-primary-green transition duration-300">Testimoni</a>
+                    <a href="#kontak" class="text-secondary-gray hover:text-primary-green transition duration-300">Kontak</a>
+                </div>
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-secondary-gray hover:text-primary-green focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-green">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#hero" class="block px-3 py-2 rounded-md text-base font-medium text-secondary-gray hover:bg-light-gray hover:text-primary-green">Beranda</a>
+                <a href="#tentang" class="block px-3 py-2 rounded-md text-base font-medium text-secondary-gray hover:bg-light-gray hover:text-primary-green">Tentang Kami</a>
+                <a href="#layanan" class="block px-3 py-2 rounded-md text-base font-medium text-secondary-gray hover:bg-light-gray hover:text-primary-green">Layanan</a>
+                <a href="#testimoni" class="block px-3 py-2 rounded-md text-base font-medium text-secondary-gray hover:bg-light-gray hover:text-primary-green">Testimoni</a>
+                <a href="#kontak" class="block px-3 py-2 rounded-md text-base font-medium text-secondary-gray hover:bg-light-gray hover:text-primary-green">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="pt-16 bg-cover bg-center h-screen flex items-center" style="background-image: url('assets/img/hero-bg.jpg');">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-white bg-black bg-opacity-40 p-8 rounded-lg">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                    Sehat Alami dengan Akupunktur Permata
+                </h1>
+                <p class="text-xl sm:text-2xl mb-8 font-light max-w-xl">
+                    Solusi pengobatan holistik untuk keseimbangan tubuh dan pikiran Anda.
+                </p>
+                <a href="#kontak" class="cta-button bg-primary-green hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105 inline-block">
+                    Jadwalkan Konsultasi Gratis
+                </a>
+            </div>
+        </section>
+
+        <section id="tentang" class="py-20 bg-light-gray">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-secondary-gray mb-4">Mengapa Memilih Kami?</h2>
+                <p class="text-lg mb-12 max-w-3xl mx-auto">Akupunktur didukung oleh terapis bersertifikat dan praktik klinis yang teruji, berkomitmen pada standar kebersihan dan keamanan tertinggi.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <svg class="h-10 w-10 text-primary-green mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944c-1.25.106-2.52.463-3.77.92-3.047 1.127-5.51 3.59-6.637 6.637C1.405 13.48 1.048 14.75 1 16c.056 2.61.85 5.16 2.39 7.31"/></svg>
+                        <h3 class="text-xl font-bold mb-2">Terapis Ahli</h3>
+                        <p>Pengalaman bertahun-tahun dalam akupunktur medis dan tradisional.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <svg class="h-10 w-10 text-primary-green mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <h3 class="text-xl font-bold mb-2">Pendekatan Holistik</h3>
+                        <p>Fokus pada akar masalah, bukan hanya gejala.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <svg class="h-10 w-10 text-primary-green mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                        <h3 class="text-xl font-bold mb-2">Terpercaya</h3>
+                        <p>Ratusan pasien telah merasakan manfaat pengobatan kami.</p>
+                    </div>
+                </div>
+                <a href="#kontak" class="cta-button mt-12 bg-secondary-gray hover:bg-gray-700 text-white font-bold py-3 px-8 rounded-full shadow-md transition duration-300 inline-block">
+                    Dapatkan Penawaran Khusus
+                </a>
+            </div>
+        </section>
+
+        <section id="layanan" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-secondary-gray mb-4">Layanan Unggulan Kami</h2>
+                <p class="text-lg mb-12 max-w-3xl mx-auto">Kami menawarkan berbagai terapi akupunktur yang disesuaikan dengan kebutuhan kesehatan Anda.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="assets/img/service-1.jpg" alt="Akupunktur Nyeri" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-secondary-gray mb-2">Akupunktur Nyeri</h3>
+                            <p class="mb-4">Mengatasi nyeri punggung, migrain, nyeri sendi, dan masalah muskuloskeletal lainnya.</p>
+                            <a href="#kontak" class="text-primary-green font-semibold hover:underline">Detail & Janji Temu &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="assets/img/service-2.jpg" alt="Akupunktur Kecantikan" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-secondary-gray mb-2">Akupunktur Kecantikan</h3>
+                            <p class="mb-4">Peremajaan kulit alami, mengurangi kerutan, dan meningkatkan elastisitas wajah.</p>
+                            <a href="#kontak" class="text-primary-green font-semibold hover:underline">Detail & Janji Temu &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300">
+                        <img src="assets/img/service-3.jpg" alt="Akupunktur Kesehatan Reproduksi" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-secondary-gray mb-2">Akupunktur Reproduksi</h3>
+                            <p class="mb-4">Mendukung kesuburan, keseimbangan hormon, dan kesehatan ibu hamil.</p>
+                            <a href="#kontak" class="text-primary-green font-semibold hover:underline">Detail & Janji Temu &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="#kontak" class="cta-button mt-12 bg-primary-green hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full shadow-md transition duration-300 inline-block">
+                    Lihat Semua Layanan
+                </a>
+            </div>
+        </section>
+
+        <section id="testimoni" class="py-20 bg-light-gray">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-secondary-gray text-center mb-12">Kata Mereka yang Telah Merasakan Manfaat</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-primary-green">
+                        <p class="italic mb-4">"Nyeri migrain yang sering kambuh kini jauh berkurang setelah beberapa sesi. Pelayanannya sangat profesional dan tempatnya nyaman."</p>
+                        <p class="font-bold text-secondary-gray">- Siti A.</p>
+                        <p class="text-sm">Pegawai Swasta</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-primary-green">
+                        <p class="italic mb-4">"Akupunktur kecantikannya luar biasa! Wajah terlihat lebih segar dan alami, tanpa operasi. Sangat direkomendasikan."</p>
+                        <p class="font-bold text-secondary-gray">- Budi H.</p>
+                        <p class="text-sm">Wiraswasta</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-primary-green">
+                        <p class="italic mb-4">"Terapisnya sangat sabar dan informatif. Program untuk kesuburan yang kami ikuti memberikan hasil positif. Terima kasih Akupunktur Permata!"</p>
+                        <p class="font-bold text-secondary-gray">- Keluarga R.</p>
+                        <p class="text-sm">Pasangan Suami Istri</p>
+                    </div>
+                </div>
+                <div class="text-center mt-12">
+                    <a href="#kontak" class="cta-button bg-secondary-gray hover:bg-gray-700 text-white font-bold py-3 px-8 rounded-full shadow-md transition duration-300 inline-block">
+                        Baca Lebih Banyak Ulasan
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-secondary-gray mb-4">Hubungi Kami</h2>
+                <p class="text-lg mb-12 max-w-3xl mx-auto">Siap memulai perjalanan kesehatan alami Anda? Kontak kami untuk janji temu atau pertanyaan lebih lanjut.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 text-left">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-primary-green">Detail Kontak</h3>
+                        <p class="mb-4">📍 **Alamat:** Jl. Permata Indah No. 12, Jakarta Selatan</p>
+                        <p class="mb-4">📞 **Telepon:** (021) 123-4567</p>
+                        <p class="mb-6">📧 **Email:** info@akupunkturpermata.com</p>
+                        
+                        <div class="mt-8">
+                            <a href="https://maps.google.com/?q=Akupunktur+Permata" target="_blank" class="cta-button bg-primary-green hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105 inline-block">
+                                Lihat di Google Maps
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-primary-green">Kirim Pesan Cepat</h3>
+                        <form id="contact-form" class="space-y-4">
+                            <div>
+                                <input type="text" id="nama" name="nama" placeholder="Nama Lengkap" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-green focus:border-primary-green" required>
+                            </div>
+                            <div>
+                                <input type="email" id="email" name="email" placeholder="Email Anda" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-green focus:border-primary-green" required>
+                            </div>
+                            <div>
+                                <textarea id="pesan" name="pesan" rows="4" placeholder="Pesan Anda" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-green focus:border-primary-green" required></textarea>
+                            </div>
+                            <button type="submit" class="w-full cta-button bg-secondary-gray hover:bg-gray-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                                Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-secondary-gray text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2025 Akupunktur Permata. Semua Hak Cipta Dilindungi.</p>
+            <p class="mt-2">Didesain dengan <span class="text-primary-green">&hearts;</span> & Tailwind CSS</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6281234567890" target="_blank" class="fixed bottom-6 right-6 bg-primary-green hover:bg-green-700 text-white p-4 rounded-full shadow-2xl transition duration-300 transform hover:scale-110 z-30 flex items-center justify-center whatsapp-float" title="Chat via WhatsApp">
+        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.34 4.96L2.08 22l5.25-1.38c1.45.79 3.08 1.21 4.71 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.72 13.72c-.22.6-1.3.8-1.87.52-.57-.28-.96-.46-1.92-1-.8-.45-1.55-.7-2.31-1.2-1.74-1.1-3.08-2.88-3.44-3.56-.37-.7-.01-1.07.25-1.33.23-.23.5-.53.76-.8.26-.26.54-.62.82-.93.28-.3.35-.49.52-.48.16.0 1.05.39 1.63.66.58.28.9.43 1.08.67.18.24.28.6.09 1-.19.4-.59.98-.8 1.18-.2.2-.4.43-.6.64-.2.2-.4.46-.2.8.2.34.8.96 1.48 1.54.69.58 1.25.75 1.6 1.05.36.3.6.48.83.6.23.1.5.1.75.05.25-.05.8-.3 1.08-.6.28-.3.5-.7.7-1.05.2-.35.3-.3.6-.15.28.15 1.77.83 2.06.98.29.15.48.22.58.34.09.12.09.7-.5 1.3-.22.25-.49.5-1.05 1.02-.56.53-1.07.82-1.35 1z"/>
+        </svg>
+    </a>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>

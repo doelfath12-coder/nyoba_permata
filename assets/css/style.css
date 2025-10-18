@@ -1,0 +1,21 @@
+/* Custom CSS untuk Akupunktur Permata */
+
+/* Placeholder untuk Gambar (Ganti dengan gambar Anda) */
+#hero {
+    /* Ganti ini dengan gambar latar belakang yang lebih baik */
+    background-image: url('../assets/img/hero-bg.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed; /* Efek parallax opsional */
+}
+
+/* Memastikan transisi smooth pada scroll untuk navbar */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Gaya tambahan untuk tombol CTA agar konsisten */
+.cta-button {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
